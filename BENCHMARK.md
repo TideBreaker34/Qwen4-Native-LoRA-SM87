@@ -4,7 +4,7 @@ Benchmark results for the native fused/parallel LoRA **delta** kernels added in 
 measured on a NVIDIA Jetson AGX Orin 64 GB (50W power mode). This is a companion to the
 engine source published at:
 
-- Public reproduction source: [`89312dc6c00da94dd5d8e474d6ccecf4ccb43b99`](https://github.com/TideBreaker34/torch/commit/89312dc6c00da94dd5d8e474d6ccecf4ccb43b99); example labels and documentation normalized; original measured revision recorded in benchmark.json.
+- Public reproduction source: [`89312dc6c00da94dd5d8e474d6ccecf4ccb43b99`](https://github.com/TideBreaker34/torch/commit/89312dc6c00da94dd5d8e474d6ccecf4ccb43b99); generic examples and documentation normalized, inference implementation unchanged.
 - Branch: [`v4-lora-delta-kernels`](https://github.com/TideBreaker34/torch/tree/v4-lora-delta-kernels)
 - Upstream base: `skipauthenticate/torch` @ `8aad1bdb8182f167c8c4a7ef4d6129039ca7cce1` (MIT)
 
@@ -84,7 +84,6 @@ The per-run numbers behind the tables above are in
 
 ## Provenance
 
-- Engine source: `TideBreaker34/torch` branch `v4-lora-delta-kernels`, commit
-  `99a0031aa09e0d89fa7720636d25fefa9bf7b3d2` (signed).
+- Engine source: `TideBreaker34/torch` branch `v4-lora-delta-kernels`. The exact originally measured signed revision is recorded in `benchmark.json`; the public reproduction reference changes only example labels and documentation/help text.
 - Board: NVIDIA Jetson AGX Orin 64 GB, 50W power mode.
 - License: MIT (see repo `LICENSE`); upstream `skipauthenticate/torch` attribution preserved.
