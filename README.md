@@ -6,6 +6,9 @@ This is an optimized **inference-runtime source release**, not newly trained or 
 
 ## Verified matched-task results
 
+![Native LoRA V4 matched-task results](assets/adapter-overhead.svg)
+
+
 | Configuration | Correctness | Mean task wall time | Adapter overhead |
 |---|---:|---:|---:|
 | Adapter off | 10/10 | 1.332 s | — |
@@ -15,6 +18,8 @@ This is an optimized **inference-runtime source release**, not newly trained or 
 Five tasks, two runs per configuration; 30 runs total. V4 reduced adapter overhead by approximately 66.6% relative to V3. No matched raw decode throughput baseline was captured, so no tokens-per-second improvement is claimed. Configured context is 262,144 tokens; retrieval was validated at 24,065 prompt tokens, not at full configured context. The published source is the reviewed source-only release, not a claim of binary parity to the private test runtime. The focused server suite recorded 53 passes and two unresolved environment-dependent chat-template failures.
 
 ## Reproduce
+
+[Hugging Face release and tested adapter](https://huggingface.co/TideBreaker34/Qwen4-Native-LoRA-SM87) · [NVIDIA developer discussion](https://forums.developer.nvidia.com/t/optimizing-native-lora-inference-for-qwen4-35b-a3b-on-nvidia-jetson-agx-orin/394370/6)
 
 - [Reviewed V4 source archive](torch-v4-source.tar.gz), from the public reproduction source listed below, with generic example role labels and a normalized documentation path; extract and follow RELEASE-V4.md and the original README.
 - [Release notes](RELEASE-V4.md)
